@@ -6,14 +6,12 @@
 
 
 ## 📚项目内容
-
 - 登录与注册页面
 - 页面样式与浏览器端交互
 - 服务端路由与 MongoDB 数据模型
 - 仪表盘和失败提示页面
 
 ## 🛠️技术栈
-
 | 层级 | 技术 | 学习内容 |
 | --- | --- | --- |
 | 前端 | HTML、CSS、JavaScript | 表单、样式、浏览器交互 |
@@ -23,7 +21,6 @@
 | 部署 | Render | 云端部署学习记录 |
 
 ## 📒项目结构
-
 ```text
 UserLogin/
 ├── app.js                 # Express 服务入口
@@ -42,7 +39,6 @@ UserLogin/
 ```
 
 ## 💡建议学习顺序
-
 1. 从 `public/` 阅读页面结构、样式和登录页的浏览器脚本
 2. 阅读 `app.js`，观察页面与服务端路由之间的关系
 3. 阅读 `db.js` 和 `models/user.js`，了解数据库连接与数据模型的分工
@@ -52,13 +48,11 @@ UserLogin/
 
 ---
 
-
 ## 🚀创建MongoDB集群（MongoDB Atlas）
 [MongoDB集群创建-官方地址](https://cloud.mongodb.com/v2/6b34c1a482fa40c9340c9e1e#/clusters)
 ### ✅Step01：创建Project和Cluster
 <img width="1279" height="734" alt="image" src="https://github.com/user-attachments/assets/f62e5d3d-03bc-4077-a6bf-6db4524b2ce8" />
 <img width="1279" height="701" alt="image" src="https://github.com/user-attachments/assets/f1be636b-2960-4287-9833-83ede11b7d32" />
-
 
 ### ✅Step02：选择套餐 + 填写Cluster name + 选择云服务商 + 地区
 Region尽量选与Render服务相同或接近的地区
@@ -71,6 +65,10 @@ Region尽量选与Render服务相同或接近的地区
 <img width="2339" height="1279" alt="d504d268c829bcac5cd1e7566689d8e9" src="https://github.com/user-attachments/assets/fd5c2911-0d76-45f8-bd06-3e301acffcd1" />
 
 （**之后把复制的连接字符串粘贴到Render配置环境变量的VALUE里**）
+
+### 🚨Step05：开放网络访问权限！
+**SECURITY → Database&Network Access → Add IP Address → 手动输入：`0.0.0.0/0`**
+<img width="1275" height="701" alt="image" src="https://github.com/user-attachments/assets/be06927d-ae69-4544-9247-8e21a8b7356f" />
 
 ---
 
@@ -89,17 +87,21 @@ Region尽量选与Render服务相同或接近的地区
 ### ✅Step04：配置环境变量
 | KEY | VALUE |
 |---|---|
-| **MONGODB_URI** | 你的 MongoDB Atlas 连接字符串 |
+| **MONGODB_URI** | 你的 [MongoDB Atlas连接字符串](#✅Step04-连接数据库并拿到连接字符串) |
 <img width="1223" height="420" alt="image" src="https://github.com/user-attachments/assets/ec3271cd-158f-44d2-bbcc-a2b8c636fbc7" />
 
 ### ✅Step05：Deploy web service 等待部署完成
-<img width="1265" height="695" alt="image" src="https://github.com/user-attachments/assets/45523f73-1cea-4f52-b824-402f99cdc7f6" />
+<img width="1280" height="686" alt="image" src="https://github.com/user-attachments/assets/72afdc5e-79ec-4d54-a910-a525bfc4cba7" />
 
 ### 🎉Step06：复制地址 发送给你的好友测试一下😉
 点击左侧**UserLogin**，找到服务的**onrender.com**地址
 <img width="1270" height="505" alt="image" src="https://github.com/user-attachments/assets/f0fda24c-2541-4cb7-bb8a-31b2cc894d53" />
 
+### 💡Tips：刷新Render部署
+**Deploy latest commit**
+<img width="1042" height="232" alt="image" src="https://github.com/user-attachments/assets/f1778797-e277-4b0b-b387-a2bee3fa7136" />
+
+---
 
 ## 🗒️许可证
-
 仓库采用 [MIT License](LICENSE)，使用前请阅读许可证内容
