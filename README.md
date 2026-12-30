@@ -116,6 +116,10 @@ Region尽量选与Render服务相同或接近的地区
 **Deploy latest commit**
 <img width="1042" height="232" alt="image" src="https://github.com/user-attachments/assets/f1778797-e277-4b0b-b387-a2bee3fa7136" />
 
+### 💻免费版Render的启动
+如果过了相当长一段时间都没人访问网址，Render服务就会冷却，当再次打开网址时，会出现以下界面，不用担心，这是由于免费版的Render启动并没有那么快，需要**3min左右**的启动时间，静候就行☁
+<img width="1280" height="761" alt="image" src="https://github.com/user-attachments/assets/09c27b16-fd89-4f19-a8fa-771eb100fe90" />
+
 ---
 
 ## 🗒️许可证
