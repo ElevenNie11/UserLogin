@@ -1,5 +1,6 @@
 # FullStack Project 01: User Login (Using JavaScript Tech Stack🛠️)
-
+> version 1.0
+> 
 > 用原生**HTML、CSS、JavaScript 和 Node.js**搭建的用户登录与注册学习项目
 > 
 > **适合已经接触过网页基础、希望理解浏览器、服务端与数据库如何协作的学习者**
