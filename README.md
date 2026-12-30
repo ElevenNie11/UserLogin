@@ -67,7 +67,8 @@ Region尽量选与Render服务相同或接近的地区
 ### ✅Step03：数据库用户凭据
 <img width="2554" height="1462" alt="b14d287b92404e9e47f5b52c84e799ca" src="https://github.com/user-attachments/assets/545860e7-4a7f-4e97-bb62-6f1084dddb3c" />
 
-### ✅Step04：连接数据库并拿到连接字符串
+
+### <a name="connect-mongodb"></a>✅Step04：连接数据库并拿到连接字符串
 <img width="2339" height="1279" alt="d504d268c829bcac5cd1e7566689d8e9" src="https://github.com/user-attachments/assets/fd5c2911-0d76-45f8-bd06-3e301acffcd1" />
 
 （**之后把复制的连接字符串粘贴到Render配置环境变量的VALUE里**）
@@ -93,7 +94,7 @@ Region尽量选与Render服务相同或接近的地区
 ### ✅Step04：配置环境变量
 | KEY | VALUE |
 |---|---|
-| **MONGODB_URI** | 你的 [MongoDB Atlas连接字符串](#✅Step04：-连接数据库并拿到连接字符串) |
+| **MONGODB_URI** | 你的 [MongoDB Atlas连接字符串](#connect-mongodb) |
 <img width="1223" height="420" alt="image" src="https://github.com/user-attachments/assets/ec3271cd-158f-44d2-bbcc-a2b8c636fbc7" />
 
 ### ✅Step05：Deploy web service 等待部署完成
