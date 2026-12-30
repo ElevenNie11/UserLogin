@@ -25,6 +25,14 @@
 | 项目依赖 | npm、dotenv、express-session | 依赖管理、环境变量、会话相关依赖 |
 | 部署 | Render | 云端部署学习记录 |
 
+| 技术 | 作用 |
+|---|---|
+| JavaScript | 编程语言 |
+| Node.js | 让JavaScript在服务器端运行的运行环境 |
+| Express | 简化Web服务器开发的框架 |
+| MongoDB | 存储数据的数据库 |
+| Mongoose | 在Node.js中操作MongoDB的对象数据建模工具 |
+
 ## 📒项目结构
 ```text
 UserLogin/
