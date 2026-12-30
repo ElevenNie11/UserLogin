@@ -93,7 +93,7 @@ Region尽量选与Render服务相同或接近的地区
 ### ✅Step04：配置环境变量
 | KEY | VALUE |
 |---|---|
-| **MONGODB_URI** | 你的 [MongoDB Atlas连接字符串](#✅Step04-连接数据库并拿到连接字符串) |
+| **MONGODB_URI** | 你的 [MongoDB Atlas连接字符串](#✅Step04：-连接数据库并拿到连接字符串) |
 <img width="1223" height="420" alt="image" src="https://github.com/user-attachments/assets/ec3271cd-158f-44d2-bbcc-a2b8c636fbc7" />
 
 ### ✅Step05：Deploy web service 等待部署完成
