@@ -52,4 +52,4 @@ UserLogin/
 
 ## 许可证
 
-仓库采用 [MIT License](LICENSE)，使用前请阅读许可证内容。
+仓库采用 [MIT License](LICENSE)，使用前请阅读许可证内容
