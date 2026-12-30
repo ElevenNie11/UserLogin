@@ -50,24 +50,50 @@ UserLogin/
 5. 尝试修改页面样式或提示文字，记录改动与运行结果
 ### 建议先掌握JavaScript基础、HTML表单和npm的基本用法，再开始阅读服务端代码
 
+---
+
+
+## 🚀创建MongoDB集群（MongoDB Atlas）
+[MongoDB集群创建-官方地址](https://cloud.mongodb.com/v2/6b34c1a482fa40c9340c9e1e#/clusters)
+### ✅Step01：创建Project和Cluster
+<img width="1279" height="734" alt="image" src="https://github.com/user-attachments/assets/f62e5d3d-03bc-4077-a6bf-6db4524b2ce8" />
+<img width="1279" height="701" alt="image" src="https://github.com/user-attachments/assets/f1be636b-2960-4287-9833-83ede11b7d32" />
+
+
+### ✅Step02：选择套餐 + 填写Cluster name + 选择云服务商 + 地区
+Region尽量选与Render服务相同或接近的地区
+<img width="1680" height="1291" alt="image" src="https://github.com/user-attachments/assets/2bfd9c92-c4db-4fb4-bb4b-7e17edede288" />
+
+### ✅Step03：数据库用户凭据
+<img width="2554" height="1462" alt="b14d287b92404e9e47f5b52c84e799ca" src="https://github.com/user-attachments/assets/545860e7-4a7f-4e97-bb62-6f1084dddb3c" />
+
+### ✅Step04：连接数据库并拿到连接字符串
+<img width="2339" height="1279" alt="d504d268c829bcac5cd1e7566689d8e9" src="https://github.com/user-attachments/assets/fd5c2911-0d76-45f8-bd06-3e301acffcd1" />
+
+（**之后把复制的连接字符串粘贴到Render配置环境变量的VALUE里**）
+
+---
+
 ## 🚀Render部署过程
 [Render部署教程-官方地址](https://render.com/docs/deploy-node-express-app)
-### ✅Step01：在 Render 中为你的项目创建一个 Project
+### ✅Step01：在Render中为你的项目创建一个Project然后：Create new service
 <img width="1264" height="689" alt="cfd28fa244fd2e47c7472a546057c785" src="https://github.com/user-attachments/assets/8000629f-4694-4aad-9d19-ed6153607861" />
 
 ### ✅Step02：New Web Services
 <img width="1260" height="681" alt="28246d17ecfc36fd04207ce89cbb2e09" src="https://github.com/user-attachments/assets/3b41aad5-d8bc-466f-80b2-fbea2a188522" />
 
 ### ✅Step03: 填写配置（以本项目为例）
-<img width="1250" height="521" alt="image" src="https://github.com/user-attachments/assets/d21b4a3b-4150-457d-8c2d-649687f7a9f5" />
+<img width="1257" height="576" alt="image" src="https://github.com/user-attachments/assets/f7466849-907d-4288-9f16-eb72e8c5dded" />
 <img width="1222" height="559" alt="image" src="https://github.com/user-attachments/assets/251d8862-5949-4ca3-9ddd-85bf236b3bbb" />
 
 ### ✅Step04：配置环境变量
 | KEY | VALUE |
 |---|---|
-| `MONGODB_URI` | 你的 MongoDB Atlas 连接字符串 |
-<img width="1224" height="293" alt="image" src="https://github.com/user-attachments/assets/06bb94cc-de89-4c06-be85-2a236506f997" />
+| **MONGODB_URI** | 你的 MongoDB Atlas 连接字符串 |
+<img width="1223" height="420" alt="image" src="https://github.com/user-attachments/assets/ec3271cd-158f-44d2-bbcc-a2b8c636fbc7" />
 
+### ✅Step05：Deploy web service 等待部署完成
+<img width="1265" height="695" alt="image" src="https://github.com/user-attachments/assets/45523f73-1cea-4f52-b824-402f99cdc7f6" />
 
 ## 🗒️许可证
 
