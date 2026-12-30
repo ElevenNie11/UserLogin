@@ -95,6 +95,11 @@ Region尽量选与Render服务相同或接近的地区
 ### ✅Step05：Deploy web service 等待部署完成
 <img width="1265" height="695" alt="image" src="https://github.com/user-attachments/assets/45523f73-1cea-4f52-b824-402f99cdc7f6" />
 
+### 🎉Step06：复制地址 发送给你的好友测试一下😉
+点击左侧**UserLogin**，找到服务的**onrender.com**地址
+<img width="1270" height="505" alt="image" src="https://github.com/user-attachments/assets/f0fda24c-2541-4cb7-bb8a-31b2cc894d53" />
+
+
 ## 🗒️许可证
 
 仓库采用 [MIT License](LICENSE)，使用前请阅读许可证内容
