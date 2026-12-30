@@ -52,11 +52,22 @@ UserLogin/
 
 ## 🚀Render部署过程
 [Render部署教程-官方地址](https://render.com/docs/deploy-node-express-app)
-<<<<<<< HEAD
-=======
+### ✅Step01：在 Render 中为你的项目创建一个 Project
+<img width="1264" height="689" alt="cfd28fa244fd2e47c7472a546057c785" src="https://github.com/user-attachments/assets/8000629f-4694-4aad-9d19-ed6153607861" />
 
-## 🗒️许可证
->>>>>>> a90883d22f7e22e099a416717276c18d164ab019
+### ✅Step02：New Web Services
+<img width="1260" height="681" alt="28246d17ecfc36fd04207ce89cbb2e09" src="https://github.com/user-attachments/assets/3b41aad5-d8bc-466f-80b2-fbea2a188522" />
+
+### ✅Step03: 填写配置（以本项目为例）
+<img width="1250" height="521" alt="image" src="https://github.com/user-attachments/assets/d21b4a3b-4150-457d-8c2d-649687f7a9f5" />
+<img width="1222" height="559" alt="image" src="https://github.com/user-attachments/assets/251d8862-5949-4ca3-9ddd-85bf236b3bbb" />
+
+### ✅Step04：配置环境变量
+| KEY | VALUE |
+|---|---|
+| `MONGODB_URI` | 你的 MongoDB Atlas 连接字符串 |
+<img width="1224" height="293" alt="image" src="https://github.com/user-attachments/assets/06bb94cc-de89-4c06-be85-2a236506f997" />
+
 
 ## 🗒️许可证
 
