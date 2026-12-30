@@ -11,6 +11,12 @@
 - 服务端路由与 MongoDB 数据模型
 - 仪表盘和失败提示页面
 
+<img width="1280" height="763" alt="image" src="https://github.com/user-attachments/assets/438e7121-a1b5-4e1a-b29b-1dcb19645a87" />
+<img width="1280" height="763" alt="image" src="https://github.com/user-attachments/assets/34677aa3-ac7d-4dd6-a7d4-0285bb64aad7" />
+<img width="494" height="169" alt="image" src="https://github.com/user-attachments/assets/69ee7ebb-230c-4df9-be26-d01922fe3d0e" />
+<img width="557" height="132" alt="image" src="https://github.com/user-attachments/assets/c0f4d89b-0255-4364-96ef-22643744b755" />
+
+
 ## 🛠️技术栈
 | 层级 | 技术 | 学习内容 |
 | --- | --- | --- |
